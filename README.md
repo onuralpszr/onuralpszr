@@ -39,6 +39,8 @@
 
 </div>
 
+<a href="https://gitscout.io/u/onuralpszr"><img align="right" src="https://gitscout.io/badge/onuralpszr.png?size=medium" alt="Gitscout" width="220"></a>
+
 👋 **Greetings everyone!** I'm **Onuralp**, a **Senior Machine Learning Engineer [@Ultralytics](https://github.com/ultralytics)**. I work on **computer vision** with **Python**, **Rust**, **C++** and **Kotlin**: R&D on the next improvements to **YOLO**, the training code, and fast inference through **ONNX**, **TensorRT** and **ExecuTorch**, on a strong **DevOps / MLOps** foundation.
 
 Right now I'm also **learning and experimenting with VLMs and vision embedding models**, and **contributing to the PyTorch source**. Ask me about YOLO, PyTorch, VLMs, open source and Fedora Linux.
@@ -150,10 +152,6 @@ $ git log --oneline --milestones --author="Onuralp"
     <source media="(prefers-color-scheme: light)" srcset="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=default&hide_border=true">
     <img alt="Onuralp's GitHub streak stats" src="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=dark&hide_border=true" width="60%">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://gitscout.io/u/onuralpszr"><img src="https://gitscout.io/badge/onuralpszr.png?size=medium" alt="Gitscout" width="220"></a>
 </p>
 
 <details>
