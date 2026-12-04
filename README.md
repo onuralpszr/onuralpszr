@@ -148,14 +148,6 @@ $ git log --oneline --milestones --author="Onuralp"
   <img alt="GitHub contributions per year: 2021 243, 2022 466, 2023 2,044, 2024 2,620, 2025 2,320, 2026 growing" src="./assets/readme/contributions-dark.svg" width="100%">
 </picture>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=dark&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=default&hide_border=true">
-    <img alt="Onuralp's GitHub streak stats" src="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=dark&hide_border=true" width="60%">
-  </picture>
-</p>
-
 <details>
 <summary><b>🧬 <code>model.fit(epochs=1000)</code></b></summary>
 <br>
