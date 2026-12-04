@@ -23,6 +23,7 @@
     <img alt="commiter" src="https://user-badge.committers.top/turkey_public/onuralpszr.svg" alt="committers.top badge"> </a>
     <a href="https://huggingface.co/onuralpszr"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FF9A00?logo=HuggingFace&logoColor=white"></a>
     <a href="https://onuralpsezer.com"><img alt="Website" src="https://img.shields.io/badge/Website-onuralpsezer.com-4A71D9?logo=internet-explorer&logoColor=white"></a>
+    <a href="https://gitscout.io/u/onuralpszr"><img alt="Gitscout" src="https://gitscout.io/badge/onuralpszr.svg"></a>
 </p>
 
 <p align="center">
@@ -142,6 +143,18 @@ $ git log --oneline --milestones --author="Onuralp"
   <source media="(prefers-color-scheme: light)" srcset="./assets/readme/contributions-light.svg">
   <img alt="GitHub contributions per year: 2021 243, 2022 466, 2023 2,044, 2024 2,620, 2025 2,320, 2026 growing" src="./assets/readme/contributions-dark.svg" width="100%">
 </picture>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=dark&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=default&hide_border=true">
+    <img alt="Onuralp's GitHub streak stats" src="https://ghstats.onuralpsezer.com/?user=onuralpszr&theme=dark&hide_border=true" width="60%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://gitscout.io/u/onuralpszr"><img src="https://gitscout.io/badge/onuralpszr.png?size=medium" alt="Gitscout" width="220"></a>
+</p>
 
 <details>
 <summary><b>🧬 <code>model.fit(epochs=1000)</code></b></summary>
