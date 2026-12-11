@@ -107,7 +107,8 @@ From research to production, this is the path my work takes every day:
 | [xps-fedora](https://github.com/onuralpszr/xps-fedora) | Fedora on the Dell XPS 16 (Intel Panther Lake): kernel patches, IPU7 camera, IR face unlock, NPU and an Intel AI stack, packaged as RPMs on [COPR](https://copr.fedorainfracloud.org/coprs/thunderbirdtr/xps-fedora/) |
 | [colabsh](https://github.com/onuralpszr/colabsh) | CLI for Google Colab: execute code and interact with Colab from the terminal |
 | [yuko](https://github.com/onuralpszr/yuko) | Rust-backed validators for common validation tasks, as a Python package |
-| [python-pizza-talk](https://github.com/onuralpszr/python-pizza-talk) | Animated slides and a live in-browser YOLO demo for Python Pizza Istanbul 2026 |
+| [python-pizza-talk](https://github.com/onuralpszr/python-pizza-talk) | Animated slides and a live in-browser YOLO demo for Python Pizza Istanbul 2026 ([pizza.onuralpsezer.com](https://pizza.onuralpsezer.com/)) |
+| [sherlock-py](https://github.com/onuralpszr/sherlock-py) | Synthetic data, YOLO26 and a WebGPU slide deck that solves a mystery live for GDG Kütahya 2026 ([sherlock-py.onuralpsezer.com](https://sherlock-py.onuralpsezer.com/)) |
 
 <details>
 <summary><b>📜 <code>projects::past()</code></b></summary>
@@ -128,6 +129,7 @@ From research to production, this is the path my work takes every day:
 
 ```console
 $ git log --oneline --milestones --author="Onuralp"
+2026  🔍 Sherlock.py: solving a mystery live with computer vision at GDG Kütahya
 2026  🍕 model.predict(): real-time edge vision talk at Python Pizza Istanbul
 2026  🛠️ No GPU Left Behind: hybrid YOLO training workshop at GDG Samsun DevFest
 2026  🦀 Created TrackForge: Rust multi-object tracking (ByteTrack, DeepSORT, OC-SORT, BoT-SORT, TrackTrack and more) + Python bindings
@@ -256,6 +258,7 @@ I co-maintain **[SAHI](https://github.com/obss/sahi)** and was previously a co-m
 | When | Talk | Event | |
 |:---|:---|:---|:---:|
 | `Dec 2026` | [Nerede? Turkish-English Semantic Search with EmbeddingGemma 2](https://onuralpszr.github.io/nerede/) | GDG DevFest İstanbul 2026 | 📝 proposal |
+| `Dec 2026` | [Sherlock.py: Solving a Mystery Live with Computer Vision](https://sherlock-py.onuralpsezer.com/) | GDG Kütahya 2026 | 🔍 live demo |
 | `Nov 2026` | [model.predict(): Real-Time Edge Vision with Ultralytics](https://pizza.onuralpsezer.com/) | Python Pizza Istanbul 2026 | 🍕 live demo |
 | `Oct 2026` | [No GPU Left Behind: Hybrid Ultralytics YOLO Training and Fast Execution](https://onuralpszr.github.io/gdg-samsun-etkinlik-2026-workshop/) | GDG Samsun DevFest 2026 | 🛠️ workshop |
 | `Jun 2025` | [Computer Vision with Supervision](./Presentations/openSUSE-Conf-2025/supervision-computer-vision) | openSUSE Conference 2025 | 🐍 code |
